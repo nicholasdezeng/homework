@@ -1,8 +1,8 @@
-# 🔮 Dataset
+#  Dataset
 
 The dataset is available at [Kaggle](https://www.kaggle.com/datasets/xuhangc/underwaterbenchmarkdataset).
 
-# ⚙️ Usage
+#  Usage
 
 ## Training
 
